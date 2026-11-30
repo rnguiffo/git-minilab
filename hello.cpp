@@ -10,4 +10,4 @@ int main () {
   cout << a.getX() << endl;
 }
 
-// Changes made on main
+// Merge conflict resolved
