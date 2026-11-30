@@ -10,4 +10,4 @@ int main () {
   cout << a.getX() << endl;
 }
 
-// Second commit
+// Testing git diff
