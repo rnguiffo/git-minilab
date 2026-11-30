@@ -1,0 +1,3 @@
+myclass.h
+*.txt
+# Ignore header and text files
